@@ -2,7 +2,7 @@ package com.ak.track_my_family
 
 import cats.effect.{IO, IOApp}
 
-object Test extends IOApp.Simple {
+object TestOld extends IOApp.Simple {
 
   def run: IO[Unit] = {
     helloClient("A", "B")

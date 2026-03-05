@@ -3,7 +3,7 @@ ThisBuild / scalaVersion := "3.8.1"
 
 import sbtassembly.MergeStrategy
 
-val Http4sVersion = "0.23.18" // Check for the latest version
+val Http4sVersion = "0.23.27" // Check for the latest version
 val catsEffectVersion = "3.4.8" // Check for a compatible cats-effect version
 
 libraryDependencies ++= Seq(
@@ -15,7 +15,8 @@ libraryDependencies ++= Seq(
   "io.circe" %% "circe-core" % "0.14.9",
   "io.circe" %% "circe-generic" % "0.14.9", // Optional for auto-derivation of JSON codecs
   //"io.circe" %% "circe-literal" % "0.14.9", // Optional for string interpolation to JSON model
-  "io.circe" %% "circe-parser" % "0.14.9"
+  "io.circe" %% "circe-parser" % "0.14.9",
+"com.github.jwt-scala" %% "jwt-core" % "9.4.5"
 )
 
 lazy val root = (project in file("."))
